@@ -1,0 +1,2 @@
+date,time,AX,AY,AZ,GX,GY,GZ,Position_X,Position_Y,Position_Z,Mean_Accel,Std_Accel,Angular_Velocity,Peak_Accel
+2025-03-06,21:50:43,2.92,8.91,-1.96,-0.0,-0.06,-0.06,0.0,0.0,0.0,3.2900000000000005,5.444437528340278,0.08485281374238571,9.578940442449781
